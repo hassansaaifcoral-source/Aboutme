@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Hassan Saaif</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">HS</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="professional.html">Professional</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="container">
+      <p class="page-eyebrow">Get to know me</p>
+      <h1 class="page-title">About <em>Me</em></h1>
+    </div>
+  </div>
+
+  <main class="main-content">
+    <div class="container">
+
+      <!-- AVATAR BLOCK -->
+      <section class="avatar-section">
+        <div class="avatar-ring">
+          <div class="avatar-wrap">
+            <img
+              src="avatar.png"
+              alt="Hassan Saaif avatar"
+              class="avatar-img"
+              onerror="this.style.display='none'; document.getElementById('avatarFallback').style.display='flex';"
+            />
+            <div id="avatarFallback" class="avatar-fallback">HS</div>
+          </div>
+        </div>
+        <h2 class="avatar-name">Hassan Saaif</h2>
+        <p class="avatar-tagline">Capturing moments. Crafting stories. Building brands.</p>
+      </section>
+
+      <!-- PERSONAL STORY -->
+      <section class="content-section">
+        <div class="section-label">01</div>
+        <h2 class="section-title">Personal Story</h2>
+        <div class="section-body">
+          <p>
+            Growing up in the sun-drenched archipelago of Malé, Maldives, I developed an early appreciation
+            for beauty in the world around me — from the turquoise waters at dawn to the vibrant street life
+            of the capital island. That sensitivity to aesthetics naturally led me to photography, and later
+            to marketing, where I discovered I could channel creativity into something purposeful.
+          </p>
+          <p>
+            Studying marketing at Maldives National University has sharpened my understanding of consumer
+            behaviour, brand psychology, and digital ecosystems. Every course, every project, and every
+            late-night design session has brought me closer to my vision of becoming a digital marketing
+            manager who builds brands that genuinely connect with people.
+          </p>
+        </div>
+      </section>
+
+      <!-- HOBBIES -->
+      <section class="content-section">
+        <div class="section-label">02</div>
+        <h2 class="section-title">Hobbies &amp; Interests</h2>
+        <div class="hobbies-grid">
+          <div class="hobby-card">
+            <div class="hobby-icon">📷</div>
+            <h3>Photography</h3>
+            <p>From landscapes to street portraits, I chase light and authentic moments. Photography taught me to see the world with intention.</p>
+          </div>
+          <div class="hobby-card">
+            <div class="hobby-icon">🎨</div>
+            <h3>Graphic Design</h3>
+            <p>I love crafting visual identities and social media content — blending colour theory with storytelling to make brands stand out.</p>
+          </div>
+          <div class="hobby-card">
+            <div class="hobby-icon">📱</div>
+            <h3>Social Media</h3>
+            <p>Staying on top of trends, algorithms, and content formats is not just work — it's genuinely fascinating to me.</p>
+          </div>
+          <div class="hobby-card">
+            <div class="hobby-icon">🌊</div>
+            <h3>Island Life</h3>
+            <p>Exploring the islands of Maldives — by boat, by fin, or simply watching the horizon — keeps me grounded and inspired.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- GOALS & ACHIEVEMENTS -->
+      <section class="content-section">
+        <div class="section-label">03</div>
+        <h2 class="section-title">Goals &amp; Achievements</h2>
+        <div class="ga-grid">
+          <div class="ga-block ga-block--goal">
+            <div class="ga-tag">Personal Goal</div>
+            <div class="ga-icon">🎯</div>
+            <h3>Digital Marketing Manager</h3>
+            <p>
+              My north star is to lead a dynamic marketing team as a Digital Marketing Manager —
+              shaping strategy across SEO, paid media, content, and brand identity for a forward-thinking
+              organisation.
+            </p>
+          </div>
+          <div class="ga-block ga-block--achievement">
+            <div class="ga-tag">Achievement</div>
+            <div class="ga-icon">🏅</div>
+            <h3>Higher Distinction Graduate</h3>
+            <p>
+              I'm proud to have graduated with Higher Distinction — a recognition of consistent dedication,
+              academic excellence, and a commitment to going beyond what is required.
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-name">Hassan Saaif</p>
+      <p class="footer-sub">Malé, Maldives &nbsp;·&nbsp; Marketing Student at MNU</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('navToggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      toggle.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

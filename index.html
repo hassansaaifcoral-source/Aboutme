@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hassan Saaif — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body class="home-page">
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">HS</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="professional.html">Professional</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-bg-text" aria-hidden="true">SAAIF</div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Welcome to my corner of the web</p>
+      <h1 class="hero-name">Hassan<br /><em>Saaif</em></h1>
+      <p class="hero-tagline">Marketing Student &nbsp;·&nbsp; Storyteller &nbsp;·&nbsp; Aspiring Digital Strategist</p>
+      <p class="hero-intro">
+        I'm a marketing student at MNU, based in the beautiful islands of Malé, Maldives, passionate about
+        the intersection of creativity and strategy. I believe great brands are built on compelling stories — and I'm
+        here to tell them.
+      </p>
+      <div class="hero-cta">
+        <a href="about.html" class="btn btn-primary">Learn About Me</a>
+        <a href="professional.html" class="btn btn-outline">View My CV</a>
+      </div>
+    </div>
+    <div class="hero-deco" aria-hidden="true">
+      <div class="deco-ring deco-ring--1"></div>
+      <div class="deco-ring deco-ring--2"></div>
+      <div class="deco-line"></div>
+    </div>
+  </header>
+
+  <!-- SNAPSHOT SECTION -->
+  <section class="snapshot">
+    <div class="container">
+      <div class="snapshot-grid">
+        <div class="snap-card">
+          <span class="snap-icon">🎓</span>
+          <h3>Education</h3>
+          <p>Marketing at Maldives National University — graduated with Higher Distinction</p>
+        </div>
+        <div class="snap-card">
+          <span class="snap-icon">📸</span>
+          <h3>Creative Soul</h3>
+          <p>Photography fuels my eye for detail and visual storytelling in everything I do</p>
+        </div>
+        <div class="snap-card">
+          <span class="snap-icon">🚀</span>
+          <h3>Ambition</h3>
+          <p>Working toward becoming a Digital Marketing Manager, shaping brands of tomorrow</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-name">Hassan Saaif</p>
+      <p class="footer-sub">Malé, Maldives &nbsp;·&nbsp; Marketing Student at MNU</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('navToggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      toggle.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
